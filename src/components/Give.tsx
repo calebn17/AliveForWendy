@@ -72,7 +72,7 @@ export default function Give() {
             </span>
             <a
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown border border-ink text-ink hover:bg-ink hover:text-cream"
-              href="/#newsletter"
+              href={`${import.meta.env.BASE_URL}#newsletter`}
             >
               Stay Connected
               <ArrowRightIcon />

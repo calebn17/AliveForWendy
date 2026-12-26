@@ -1,12 +1,12 @@
 import NewsletterForm from './NewsletterForm'
 
 const exploreLinks = [
-  { label: 'Our Story', href: '/#story' },
-  { label: 'Our Mission', href: '/#mission' },
-  { label: 'Our Impact', href: '/#impact' },
-  { label: 'ALIVE', href: '/#alive' },
-  { label: 'About Us', href: '/#about' },
-  { label: 'Give', href: '/#give' },
+  { label: 'Our Story', href: `${import.meta.env.BASE_URL}#story` },
+  { label: 'Our Mission', href: `${import.meta.env.BASE_URL}#mission` },
+  { label: 'Our Impact', href: `${import.meta.env.BASE_URL}#impact` },
+  { label: 'ALIVE', href: `${import.meta.env.BASE_URL}#alive` },
+  { label: 'About Us', href: `${import.meta.env.BASE_URL}#about` },
+  { label: 'Give', href: `${import.meta.env.BASE_URL}#give` },
 ] as const
 
 const pendingLinks = ['Contact', 'Privacy Policy'] as const

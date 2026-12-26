@@ -63,7 +63,7 @@ export default function Story() {
             delay={120}
           >
             <img
-              src="/wendy-mountain-top-joy.jpg"
+              src={`${import.meta.env.BASE_URL}wendy-mountain-top-joy.jpg`}
               alt="Wendy on a mountain lookout, arms flung wide and laughing, hair flying in the wind"
               width={1800}
               height={2400}
@@ -71,7 +71,7 @@ export default function Story() {
               className="col-span-7 aspect-[3/4] w-full object-cover lg:mt-24"
             />
             <img
-              src="/wendy-and-sister-wedding.jpg"
+              src={`${import.meta.env.BASE_URL}wendy-and-sister-wedding.jpg`}
               alt="Wendy and her sister laughing together, bouquets in hand, at her sister’s wedding"
               width={1280}
               height={1920}

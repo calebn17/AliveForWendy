@@ -37,7 +37,7 @@ export default function Alive() {
       <div className="bg-background">
         <Reveal className="mx-auto w-full max-w-[1400px] px-6 md:px-10 lg:px-14 flex flex-col gap-6 py-12 md:flex-row md:items-end md:justify-between lg:py-16">
           <img
-            src="/alive-logo.png"
+            src={`${import.meta.env.BASE_URL}alive-logo.png`}
             alt="ALIVE"
             width={937}
             height={214}
@@ -110,7 +110,7 @@ export default function Alive() {
               delay={120}
             >
               <img
-                src="/alive-outdoor-fitness-class.jpg"
+                src={`${import.meta.env.BASE_URL}alive-outdoor-fitness-class.jpg`}
                 alt="People moving together in an outdoor fitness class on the grass under the trees at ALIVE 2026"
                 width={1920}
                 height={1280}
@@ -118,7 +118,7 @@ export default function Alive() {
                 className="col-span-12 aspect-[3/2] w-full object-cover"
               />
               <img
-                src="/alive-attendees-mirror-selfie.jpg"
+                src={`${import.meta.env.BASE_URL}alive-attendees-mirror-selfie.jpg`}
                 alt="Friends crouching together on the grass to take a photo in the ALIVE mirror at the festival"
                 width={1280}
                 height={1920}
@@ -128,7 +128,7 @@ export default function Alive() {
               <div className="col-span-7 flex min-h-0 flex-col gap-4 lg:gap-5">
                 <div className="relative min-h-0 flex-1">
                   <img
-                    src="/alive-wellness-village.jpg"
+                    src={`${import.meta.env.BASE_URL}alive-wellness-village.jpg`}
                     alt="Visitors strolling a tree-lined path between the tents of the Wellness Village at ALIVE 2026"
                     width={1920}
                     height={1280}
@@ -138,7 +138,7 @@ export default function Alive() {
                 </div>
                 <div className="relative min-h-0 flex-1 max-sm:hidden">
                   <img
-                    src="/alive-group-gathering.jpg"
+                    src={`${import.meta.env.BASE_URL}alive-group-gathering.jpg`}
                     alt="A large crowd of ALIVE 2026 attendees gathered on the grass beneath the trees at Washington Park"
                     width={1920}
                     height={1280}
@@ -148,7 +148,7 @@ export default function Alive() {
                 </div>
               </div>
               <img
-                src="/alive-group-gathering.jpg"
+                src={`${import.meta.env.BASE_URL}alive-group-gathering.jpg`}
                 alt="A large crowd of ALIVE 2026 attendees gathered on the grass beneath the trees at Washington Park"
                 width={1920}
                 height={1280}

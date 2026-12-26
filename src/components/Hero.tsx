@@ -46,14 +46,14 @@ export default function Hero() {
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
                 className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown bg-ink text-cream hover:bg-brown"
-                href="/#mission"
+                href={`${import.meta.env.BASE_URL}#mission`}
               >
                 Explore Our Mission
                 <ArrowRightIcon />
               </a>
               <a
                 className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown border border-ink text-ink hover:bg-ink hover:text-cream"
-                href="/#story"
+                href={`${import.meta.env.BASE_URL}#story`}
               >
                 Meet Wendy
                 <ArrowRightIcon />
@@ -63,7 +63,7 @@ export default function Hero() {
         </div>
         <div className="px-6 pb-12 md:px-10 lg:col-span-5 lg:px-0 lg:pb-0">
           <img
-            src="/wendy-kayaking-adventure.jpg"
+            src={`${import.meta.env.BASE_URL}wendy-kayaking-adventure.jpg`}
             alt="Wendy laughing in a kayak on the water, one arm raised to the sky"
             width={1440}
             height={1920}

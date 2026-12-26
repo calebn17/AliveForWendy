@@ -1,11 +1,11 @@
 import { useState } from 'react'
 
 const navLinks = [
-  { label: 'Our Story', href: '/#story' },
-  { label: 'Our Mission', href: '/#mission' },
-  { label: 'Our Impact', href: '/#impact' },
-  { label: 'ALIVE', href: '/#alive' },
-  { label: 'About Us', href: '/#about' },
+  { label: 'Our Story', href: `${import.meta.env.BASE_URL}#story` },
+  { label: 'Our Mission', href: `${import.meta.env.BASE_URL}#mission` },
+  { label: 'Our Impact', href: `${import.meta.env.BASE_URL}#impact` },
+  { label: 'ALIVE', href: `${import.meta.env.BASE_URL}#alive` },
+  { label: 'About Us', href: `${import.meta.env.BASE_URL}#about` },
 ] as const
 
 const giveClassName =
@@ -63,7 +63,7 @@ export default function Header() {
         <a
           aria-label="ALIVE for Wendy — home"
           className="shrink-0 text-ink"
-          href="/"
+          href={import.meta.env.BASE_URL}
         >
           <span className="inline-flex flex-col leading-none">
             <span className="font-display text-xl font-black tracking-tight">
@@ -85,12 +85,12 @@ export default function Header() {
               {link.label}
             </a>
           ))}
-          <a className={giveClassName} href="/#give">
+          <a className={giveClassName} href={`${import.meta.env.BASE_URL}#give`}>
             Give
           </a>
         </nav>
         <div className="flex items-center gap-3 lg:hidden">
-          <a className={giveClassName} href="/#give">
+          <a className={giveClassName} href={`${import.meta.env.BASE_URL}#give`}>
             Give
           </a>
           <button
