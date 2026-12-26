@@ -1,3 +1,4 @@
+import { GOFUNDME_URL } from '../gofundme'
 import NewsletterForm from './NewsletterForm'
 
 const exploreLinks = [
@@ -6,7 +7,6 @@ const exploreLinks = [
   { label: 'Our Impact', href: `${import.meta.env.BASE_URL}#impact` },
   { label: 'ALIVE', href: `${import.meta.env.BASE_URL}#alive` },
   { label: 'About Us', href: `${import.meta.env.BASE_URL}#about` },
-  { label: 'Give', href: `${import.meta.env.BASE_URL}#give` },
 ] as const
 
 const pendingLinks = ['Contact', 'Privacy Policy'] as const
@@ -80,6 +80,16 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  className="underline-offset-4 decoration-gold hover:underline"
+                  href={GOFUNDME_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Give
+                </a>
+              </li>
               <li>
                 <a
                   href="https://www.instagram.com/the.alive.fest/"

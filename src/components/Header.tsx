@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { GOFUNDME_URL } from '../gofundme'
 
 const navLinks = [
   { label: 'Our Story', href: `${import.meta.env.BASE_URL}#story` },
@@ -85,12 +86,22 @@ export default function Header() {
               {link.label}
             </a>
           ))}
-          <a className={giveClassName} href={`${import.meta.env.BASE_URL}#give`}>
+          <a
+            className={giveClassName}
+            href={GOFUNDME_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Give
           </a>
         </nav>
         <div className="flex items-center gap-3 lg:hidden">
-          <a className={giveClassName} href={`${import.meta.env.BASE_URL}#give`}>
+          <a
+            className={giveClassName}
+            href={GOFUNDME_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Give
           </a>
           <button
