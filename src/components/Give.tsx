@@ -1,3 +1,4 @@
+import { GOFUNDME_URL } from '../gofundme'
 import NewsletterForm from './NewsletterForm'
 import Reveal from './Reveal'
 
@@ -64,12 +65,14 @@ export default function Give() {
             ))}
           </ul>
           <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <span
-              aria-disabled="true"
-              className="inline-flex cursor-not-allowed items-center justify-center bg-ink/55 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] text-cream"
+            <a
+              href={GOFUNDME_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown bg-ink text-cream hover:bg-brown"
             >
               Support Our Mission
-            </span>
+            </a>
             <a
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown border border-ink text-ink hover:bg-ink hover:text-cream"
               href={`${import.meta.env.BASE_URL}#newsletter`}
@@ -78,9 +81,6 @@ export default function Give() {
               <ArrowRightIcon />
             </a>
           </div>
-          <p className="mt-4 text-sm text-muted-foreground">
-            Online giving is being set up. Details will be shared here soon.
-          </p>
         </Reveal>
         <Reveal
           className="lg:col-span-5 lg:col-start-8 lg:self-end"
