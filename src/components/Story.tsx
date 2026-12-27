@@ -44,17 +44,23 @@ export default function Story() {
                 want to do the same.
               </p>
               <p>
-                That way of living is the reason this Foundation exists. Her
-                philosophy continues to inspire a growing community to move, to
-                connect and to show up fully for life and for one another.
+                Wendy was diagnosed with Mucinous ovarian cancer at just 23. Two years later, she ran out of treatment options. Before she passed, she hoped her journey could help create a different future for other women facing this disease. ALIVE for Wendy is how we carry that wish forward.
+              </p>
+              <p>
+                Her philosophy continues to inspire a growing community to move, to connect and to show up fully for life and for one another.
               </p>
             </div>
             <div className="mt-10">
               <p className="flex flex-wrap items-center gap-x-5 gap-y-2">
-                <span className="inline-flex items-center gap-3 border-b pb-2 font-display text-sm font-bold uppercase tracking-[0.16em] border-ink/40 text-ink">
+                <a
+                  href="https://www.hope4moc.org/WendyTam/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-3 border-b pb-2 font-display text-sm font-bold uppercase tracking-[0.16em] border-ink/40 text-ink transition-colors hover:border-ink hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown"
+                >
                   Get to Know Wendy
                   <ArrowRightIcon />
-                </span>
+                </a>
               </p>
             </div>
           </Reveal>

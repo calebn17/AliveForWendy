@@ -41,7 +41,7 @@ export default function Mission() {
     <section id="mission" className="border-t border-ink/10">
       <div className="mx-auto w-full max-w-[1400px] px-6 md:px-10 lg:px-14 grid gap-16 py-24 lg:grid-cols-12 lg:gap-10 lg:py-36">
         <Reveal className="lg:col-span-6">
-          <div className="lg:sticky lg:top-32">
+          <div>
             <p className="eyebrow flex items-center gap-4 text-brown">
               <span>02</span>
               <span aria-hidden="true" className="h-px w-10 bg-gold" />
@@ -53,15 +53,7 @@ export default function Mission() {
             </h2>
             <div className="mt-10 max-w-xl space-y-6 text-lg leading-relaxed text-ink/85">
               <p>
-                Mucinous ovarian cancer is a rare and underfunded form of
-                ovarian cancer. The Foundation aims to help advance dedicated
-                research and contribute to a future with better treatment
-                options for women facing this disease.
-              </p>
-              <p>
-                We are committed to advancing that research, raising awareness,
-                and creating meaningful opportunities for people to come
-                together.
+                Mucinous ovarian cancer is a rare and underfunded disease with limited treatment options. We exist to help change that by advancing dedicated research, raising awareness and bringing communities together in Wendy’s honor.
               </p>
             </div>
           </div>

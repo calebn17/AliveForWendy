@@ -87,3 +87,21 @@
     transition: none;
   }
 }
+
+.hero-two-lines {
+  font-size: clamp(2.1rem, 10.7vw, 5.5rem);
+}
+
+@media (min-width: 1024px) {
+  .hero-copy {
+    justify-content: flex-start;
+  }
+
+  .hero-headline-group {
+    margin-top: clamp(6rem, 10vw, 8.5rem);
+  }
+
+  .hero-two-lines {
+    font-size: clamp(3.4rem, 7vw, 6.4rem);
+  }
+}

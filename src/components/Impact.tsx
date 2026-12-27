@@ -59,7 +59,7 @@ export default function Impact() {
             <span>Our Impact</span>
           </p>
           <h2 className="font-display text-[clamp(2.75rem,6.2vw,5.75rem)] font-black leading-[0.95] tracking-tight mt-8 max-w-4xl">
-            What we can do together
+            What we’ve made possible together
             <span className="font-anton font-normal">.</span>
           </h2>
         </Reveal>
@@ -85,10 +85,7 @@ export default function Impact() {
             <span className="font-anton font-normal">.</span>
           </h3>
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-cream/85">
-            The $150K+ raised in Wendy’s honor through the Wendy Tam MOC Research
-            Fund helped support Mucinous ovarian cancer research through the
-            Mucinous Ovarian Cancer Coalition (MOCC), including these two
-            projects.
+            Through the Wendy Tam MOC Research Fund, our community has contributed to advancing research dedicated to this rare disease. For 2027, MOCC announced two $100,000 grants, its largest annual research commitment to date.
           </p>
           <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-14">
             <article className="border-t border-cream/25 pt-6">

@@ -72,15 +72,7 @@ export default function Alive() {
               </h2>
               <div className="mt-10 space-y-6 text-lg leading-relaxed">
                 <p>
-                  Inspired by Wendy’s philosophy of living life to the fullest,
-                  ALIVE brings people together through movement, wellness, and
-                  meaningful connection — all in support of a greater purpose.
-                </p>
-                <p>
-                  ALIVE is the Foundation’s signature community initiative: a
-                  fitness and wellness festival that celebrates living fully
-                  while raising awareness and funds for Mucinous ovarian cancer
-                  research.
+                  ALIVE is our signature community initiative, a fitness and wellness festival inspired by Wendy’s philosophy of living fully. Through movement, connection and shared experiences, we bring people together to raise awareness and support research for Mucinous ovarian cancer.
                 </p>
               </div>
               <dl className="mt-10 border-t border-ink/25">

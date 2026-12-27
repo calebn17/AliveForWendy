@@ -21,21 +21,20 @@ function ArrowRightIcon() {
 
 export default function Hero() {
   return (
-    <section className="border-b border-ink/10">
+    <section id="hero" className="border-b border-ink/10">
       <div className="mx-auto grid w-full max-w-[1400px] lg:min-h-[min(calc(100svh-5rem),52rem)] lg:grid-cols-12">
-        <div className="flex flex-col justify-between px-6 pb-14 pt-12 md:px-10 lg:col-span-7 lg:px-14 lg:pb-16 lg:pt-20">
+        <div className="flex flex-col justify-between px-6 pb-14 pt-12 md:px-10 lg:col-span-7 lg:px-14 lg:pb-16 lg:pt-20 hero-copy">
           <p className="eyebrow flex items-center gap-4 text-brown">
             <span aria-hidden="true" className="h-px w-10 bg-gold" />
             Research · Awareness · Community
           </p>
-          <div className="mt-16 lg:mt-14">
-            <h1 className="font-display text-[clamp(3.5rem,9.2vw,8.5rem)] font-black leading-[0.9] tracking-[-0.03em]">
+          <div className="mt-16 lg:mt-14 hero-headline-group">
+            <h1 className="font-display font-black leading-[0.95] tracking-[-0.03em] hero-two-lines">
               <span className="block">
-                Live fully
-                <span className="font-anton font-normal text-gold">.</span>
-              </span>
+                Life is meant
+              </span>{' '}
               <span className="block">
-                Make a difference
+                to be lived
                 <span className="font-anton font-normal text-gold">.</span>
               </span>
             </h1>

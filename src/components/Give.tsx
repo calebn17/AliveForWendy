@@ -1,5 +1,5 @@
 import { GOFUNDME_URL } from '../gofundme'
-import NewsletterForm from './NewsletterForm'
+import ContactLinks from './ContactLinks'
 import Reveal from './Reveal'
 
 const ways = [
@@ -59,7 +59,18 @@ export default function Give() {
                   {`0${index + 1}`}
                 </span>
                 <span className="font-display text-xl font-bold md:text-2xl">
-                  {way}
+                  {way === 'Support research' ? (
+                    <a
+                      href={GOFUNDME_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline-offset-4 decoration-gold transition-colors hover:text-brown hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown"
+                    >
+                      {way}
+                    </a>
+                  ) : (
+                    way
+                  )}
                 </span>
               </li>
             ))}
@@ -72,6 +83,7 @@ export default function Give() {
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown bg-ink text-cream hover:bg-brown"
             >
               Support Our Mission
+              <span aria-hidden="true">→</span>
             </a>
             <a
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown border border-ink text-ink hover:bg-ink hover:text-cream"
@@ -81,6 +93,9 @@ export default function Give() {
               <ArrowRightIcon />
             </a>
           </div>
+          <p className="mt-6 max-w-xl text-sm leading-relaxed text-ink/85">
+            While the Foundation is in formation, you can support Mucinous ovarian cancer research through the existing Wendy Tam MOC Research Fund fundraiser.
+          </p>
         </Reveal>
         <Reveal
           className="lg:col-span-5 lg:col-start-8 lg:self-end"
@@ -100,7 +115,7 @@ export default function Give() {
               experiences, and the impact we’re building together.
             </p>
             <div className="mt-10">
-              <NewsletterForm />
+              <ContactLinks />
             </div>
           </div>
         </Reveal>

@@ -1,13 +1,13 @@
 import { GOFUNDME_URL } from '../gofundme'
-import NewsletterForm from './NewsletterForm'
 
 const exploreLinks = [
   { label: 'Our Story', href: `${import.meta.env.BASE_URL}#story` },
   { label: 'Our Mission', href: `${import.meta.env.BASE_URL}#mission` },
   { label: 'Our Impact', href: `${import.meta.env.BASE_URL}#impact` },
   { label: 'ALIVE', href: `${import.meta.env.BASE_URL}#alive` },
-  { label: 'About Us', href: `${import.meta.env.BASE_URL}#about` },
 ] as const
+
+const linkClassName = 'underline-offset-4 decoration-gold hover:underline'
 
 function InstagramIcon() {
   return (
@@ -54,54 +54,50 @@ function MailIcon() {
 
 export default function Footer() {
   return (
-    <footer className="bg-ink text-cream">
-      <div className="mx-auto w-full max-w-[1400px] px-6 py-20 md:px-10 lg:px-14 lg:py-28">
-        <p className="font-display text-[clamp(2.5rem,7vw,6rem)] font-black leading-[0.95] tracking-tight">
-          Live fully
-          <span className="font-anton font-normal text-gold">.</span>
+    <footer id="footer" className="bg-ink text-cream">
+      <div className="mx-auto w-full max-w-[1400px] px-6 py-12 md:px-10 lg:px-14 min-[641px]:py-24">
+        <h2 className="mt-8 font-display text-[clamp(2.75rem,5.6vw,4.8rem)] font-black leading-[0.95] tracking-tight">
+          Life is meant
           <br />
-          Make a difference
+          to be lived
           <span className="font-anton font-normal text-gold">.</span>
-        </p>
-        <div className="mt-16 grid gap-14 border-t border-cream/20 pt-14 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
-            <span className="inline-flex flex-col leading-none">
-              <span className="font-display text-xl font-black tracking-tight">
+        </h2>
+        <div className="mt-[45px] grid grid-cols-1 gap-7 border-t border-[#777160] pt-[38px] min-[641px]:grid-cols-[1fr_.55fr] min-[641px]:gap-[42px]">
+          <div>
+            <span className="inline-flex flex-col">
+              <span className="font-display text-[23px] font-black">
                 ALIVE for Wendy
                 <span className="font-anton font-normal text-gold">.</span>
               </span>
-              <span className="mt-1 font-display text-[0.62rem] uppercase tracking-[0.34em]">
+              <span className="mt-[5px] text-[13px] uppercase tracking-[0.25em]">
                 Foundation
               </span>
             </span>
-            <p className="mt-6 text-base font-medium text-cream/90">
+            <p className="mt-[25px] text-base">
               In honor of Wendy Tam, 2000–2025.
             </p>
             <p
               id="about"
-              className="mt-6 max-w-sm text-sm leading-relaxed text-cream/70"
+              className="mt-5 max-w-[530px] text-[13px] leading-[1.6] opacity-70"
             >
               The ALIVE for Wendy Foundation is currently in formation.
               Leadership, governance and nonprofit disclosures will be published
               here as they are confirmed.
             </p>
           </div>
-          <nav aria-label="Footer" className="lg:col-span-3 lg:col-start-6">
-            <p className="eyebrow text-cream/60">Explore</p>
-            <ul className="mt-5 space-y-3 text-sm">
+          <nav aria-label="Footer">
+            <ul className="grid gap-[10px] text-[15px]">
+              <li className="eyebrow opacity-70">Explore</li>
               {exploreLinks.map((link) => (
                 <li key={link.href}>
-                  <a
-                    className="underline-offset-4 decoration-gold hover:underline"
-                    href={link.href}
-                  >
+                  <a className={linkClassName} href={link.href}>
                     {link.label}
                   </a>
                 </li>
               ))}
               <li>
                 <a
-                  className="underline-offset-4 decoration-gold hover:underline"
+                  className={linkClassName}
                   href={GOFUNDME_URL}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -115,7 +111,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="ALIVE for Wendy on Instagram"
-                  className="inline-flex items-center gap-2 underline-offset-4 decoration-gold hover:underline"
+                  className={`inline-flex items-center gap-2 ${linkClassName}`}
                 >
                   <InstagramIcon />
                   @the.alive.fest
@@ -124,7 +120,7 @@ export default function Footer() {
               <li>
                 <a
                   href="mailto:thealivefest@gmail.com"
-                  className="inline-flex items-center gap-2 underline-offset-4 decoration-gold hover:underline"
+                  className={`inline-flex items-center gap-2 ${linkClassName}`}
                 >
                   <MailIcon />
                   thealivefest@gmail.com
@@ -132,24 +128,7 @@ export default function Footer() {
               </li>
             </ul>
           </nav>
-          <div className="lg:col-span-4 lg:col-start-9">
-            <p className="font-display text-2xl font-bold">
-              Be part of what comes next
-              <span className="font-anton font-normal">.</span>
-            </p>
-            <p className="mt-3 text-sm leading-relaxed text-cream/70">
-              Stay connected with our mission, research initiatives, community
-              experiences, and the impact we’re building together.
-            </p>
-            <div className="mt-6">
-              <NewsletterForm onDark />
-            </div>
-          </div>
         </div>
-        <p className="mt-16 border-t border-cream/20 pt-6 text-xs text-cream/60">
-          © ALIVE for Wendy Foundation. Currently in formation — nonprofit
-          disclosures will appear here once confirmed.
-        </p>
       </div>
     </footer>
   )
