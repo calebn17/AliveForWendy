@@ -1,3 +1,4 @@
+import AliveFilm from './AliveFilm'
 import Reveal from './Reveal'
 
 const facts = [
@@ -54,6 +55,7 @@ export default function Alive() {
             </span>
           </p>
         </Reveal>
+        <AliveFilm />
       </div>
       <div className="bg-sand">
         <div className="mx-auto w-full max-w-[1400px] px-6 md:px-10 lg:px-14 py-20 lg:py-32">
