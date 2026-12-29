@@ -1,4 +1,5 @@
 import { GOFUNDME_URL } from '../gofundme'
+import { TALLY_GET_INVOLVED_URL } from '../tally'
 import ContactLinks from './ContactLinks'
 import Reveal from './Reveal'
 
@@ -9,26 +10,11 @@ const ways = [
   'Stay connected with the Foundation',
 ] as const
 
-function ArrowRightIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-1"
-      aria-hidden="true"
-    >
-      <path d="M5 12h14" />
-      <path d="m12 5 7 7-7 7" />
-    </svg>
-  )
-}
+const tallyLinkProps = {
+  href: TALLY_GET_INVOLVED_URL,
+  target: '_blank',
+  rel: 'noopener noreferrer',
+} as const
 
 export default function Give() {
   return (
@@ -86,11 +72,11 @@ export default function Give() {
               <span aria-hidden="true">→</span>
             </a>
             <a
+              {...tallyLinkProps}
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown border border-ink text-ink hover:bg-ink hover:text-cream"
-              href={`${import.meta.env.BASE_URL}#newsletter`}
             >
-              Stay Connected
-              <ArrowRightIcon />
+              Get Involved
+              <span aria-hidden="true">→</span>
             </a>
           </div>
           <p className="mt-6 max-w-xl text-sm leading-relaxed text-ink/85">
@@ -111,10 +97,18 @@ export default function Give() {
               <span className="font-anton font-normal text-gold">.</span>
             </h3>
             <p className="mt-6 text-base leading-relaxed text-ink/85">
-              Stay connected with our mission, research initiatives, community
-              experiences, and the impact we’re building together.
+              Help bring ALIVE 2027 to life. Join our festival planning team,
+              lead or help plan a run club, or get involved as a partner, vendor
+              or sponsor.
             </p>
-            <div className="mt-10">
+            <a
+              {...tallyLinkProps}
+              className="mt-[26px] inline-flex min-h-[52px] w-full items-center justify-center gap-[18px] border border-ink bg-ink px-6 py-3.5 font-display text-[15px] font-bold uppercase tracking-[0.15em] text-cream transition-colors hover:bg-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown"
+            >
+              Get Involved
+              <span aria-hidden="true">→</span>
+            </a>
+            <div className="mt-6">
               <ContactLinks />
             </div>
           </div>
