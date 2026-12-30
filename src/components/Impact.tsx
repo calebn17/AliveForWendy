@@ -27,27 +27,6 @@ const stats = [
 const researchLinkClassName =
   'mt-6 inline-block text-sm font-medium text-cream underline decoration-cream/60 underline-offset-4 transition-colors hover:decoration-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream'
 
-function ArrowRightIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="lucide lucide-arrow-right size-4 opacity-50"
-      aria-hidden="true"
-    >
-      <path d="M5 12h14" />
-      <path d="m12 5 7 7-7 7" />
-    </svg>
-  )
-}
-
 export default function Impact() {
   return (
     <section id="impact" className="bg-ink text-cream">
@@ -121,22 +100,14 @@ export default function Impact() {
             </article>
           </div>
         </Reveal>
-        <div className="grid gap-10 border-t border-cream/25 pt-10 lg:grid-cols-12">
-          <p className="text-sm leading-relaxed text-cream/75 lg:col-span-7">
+        <div className="border-t border-cream/25 pt-10">
+          <p className="max-w-3xl text-sm leading-relaxed text-cream/75">
             These milestones reflect fundraising and community initiatives that
             preceded the formal establishment of the ALIVE for Wendy Foundation.
             The funds were raised through the existing Wendy Tam MOC Research
             Fund and were not received or administered by the Foundation, which
             is currently in formation.
           </p>
-          <div className="lg:col-span-4 lg:col-start-9 lg:justify-self-end">
-            <p className="flex flex-wrap items-center gap-x-5 gap-y-2">
-              <span className="inline-flex items-center gap-3 border-b pb-2 font-display text-sm font-bold uppercase tracking-[0.16em] border-cream/40 text-cream">
-                Explore Our Impact
-                <ArrowRightIcon />
-              </span>
-            </p>
-          </div>
         </div>
       </div>
     </section>

@@ -15,27 +15,6 @@ const pillars = [
   },
 ] as const
 
-function ArrowRightIcon() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="lucide lucide-arrow-right size-4 opacity-50"
-      aria-hidden="true"
-    >
-      <path d="M5 12h14" />
-      <path d="m12 5 7 7-7 7" />
-    </svg>
-  )
-}
-
 export default function Mission() {
   return (
     <section id="mission" className="border-t border-ink/10">
@@ -81,14 +60,6 @@ export default function Mission() {
               </li>
             ))}
           </ol>
-          <div className="mt-10">
-            <p className="flex flex-wrap items-center gap-x-5 gap-y-2">
-              <span className="inline-flex items-center gap-3 border-b pb-2 font-display text-sm font-bold uppercase tracking-[0.16em] border-ink/40 text-ink">
-                Explore Our Mission
-                <ArrowRightIcon />
-              </span>
-            </p>
-          </div>
         </div>
       </div>
     </section>
