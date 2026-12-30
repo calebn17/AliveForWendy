@@ -6,6 +6,7 @@ const navLinks = [
   { label: 'Our Mission', href: `${import.meta.env.BASE_URL}#mission` },
   { label: 'Our Impact', href: `${import.meta.env.BASE_URL}#impact` },
   { label: 'ALIVE', href: `${import.meta.env.BASE_URL}#alive` },
+  { label: 'Get Involved', href: `${import.meta.env.BASE_URL}#getinvolved` },
 ] as const
 
 const giveClassName =

@@ -1,5 +1,5 @@
 import { GOFUNDME_URL } from '../gofundme'
-import { TALLY_GET_INVOLVED_URL } from '../tally'
+import { TALLY_GET_INVOLVED_FORM_ID, TALLY_GET_INVOLVED_URL } from '../tally'
 import ContactLinks from './ContactLinks'
 import Reveal from './Reveal'
 
@@ -10,10 +10,13 @@ const ways = [
   'Stay connected with the Foundation',
 ] as const
 
-const tallyLinkProps = {
+const tallyPopupProps = {
   href: TALLY_GET_INVOLVED_URL,
   target: '_blank',
   rel: 'noopener noreferrer',
+  'data-tally-open': TALLY_GET_INVOLVED_FORM_ID,
+  'data-tally-layout': 'modal',
+  'data-tally-overlay': '1',
 } as const
 
 export default function Give() {
@@ -72,7 +75,7 @@ export default function Give() {
               <span aria-hidden="true">→</span>
             </a>
             <a
-              {...tallyLinkProps}
+              {...tallyPopupProps}
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.16em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown border border-ink text-ink hover:bg-ink hover:text-cream"
             >
               Get Involved
@@ -88,7 +91,7 @@ export default function Give() {
           delay={120}
         >
           <div
-            id="newsletter"
+            id="getinvolved"
             className="border border-ink/15 bg-warm-white p-8 md:p-12"
           >
             <span aria-hidden="true" className="block h-px w-12 bg-gold" />
@@ -102,7 +105,7 @@ export default function Give() {
               or sponsor.
             </p>
             <a
-              {...tallyLinkProps}
+              {...tallyPopupProps}
               className="mt-[26px] inline-flex min-h-[52px] w-full items-center justify-center gap-[18px] border border-ink bg-ink px-6 py-3.5 font-display text-[15px] font-bold uppercase tracking-[0.15em] text-cream transition-colors hover:bg-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown"
             >
               Get Involved
