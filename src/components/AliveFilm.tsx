@@ -167,53 +167,55 @@ export default function AliveFilm() {
   }
 
   return (
-    <Reveal className="mx-auto w-full max-w-[1400px] px-6 pb-12 md:px-10 lg:px-14 lg:pb-16">
-      <button
-        type="button"
-        onClick={openFilm}
-        aria-haspopup="dialog"
-        aria-expanded={open}
-        aria-label="Watch the ALIVE film"
-        className="group relative block w-full overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown"
-      >
-        <img
-          src={`${import.meta.env.BASE_URL}alive-group-gathering.jpg`}
-          alt=""
-          width={1920}
-          height={1280}
-          loading="lazy"
-          className="aspect-[4/3] w-full object-cover object-[50%_62%] sm:aspect-[16/10] lg:aspect-[16/9]"
-        />
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/55 via-ink/15 to-ink/25"
-        />
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center px-4"
+    <div id="film">
+      <Reveal className="mx-auto w-full max-w-[1400px] px-6 pb-12 md:px-10 lg:px-14 lg:pb-16">
+        <button
+          type="button"
+          onClick={openFilm}
+          aria-haspopup="dialog"
+          aria-expanded={open}
+          aria-label="Watch the ALIVE film"
+          className="group relative block w-full overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brown"
         >
-          <AliveWordmark />
-          <span className="mt-1 font-display text-[clamp(1.15rem,3.4vw,2.15rem)] font-bold tracking-[0.18em] text-cream">
-            2026
+          <img
+            src={`${import.meta.env.BASE_URL}alive-group-gathering.jpg`}
+            alt=""
+            width={1920}
+            height={1280}
+            loading="lazy"
+            className="aspect-[4/3] w-full object-cover object-[50%_62%] sm:aspect-[16/10] lg:aspect-[16/9]"
+          />
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/55 via-ink/15 to-ink/25"
+          />
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center px-4"
+          >
+            <AliveWordmark />
+            <span className="mt-1 font-display text-[clamp(1.15rem,3.4vw,2.15rem)] font-bold tracking-[0.18em] text-cream">
+              2026
+            </span>
           </span>
-        </span>
-        <span className="pointer-events-none absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 font-display text-xs font-bold text-cream transition-colors group-hover:bg-brown sm:bottom-6 sm:left-6 sm:px-5 sm:py-3 sm:text-sm">
-          <PlayIcon />
-          Watch the film
-        </span>
-      </button>
-      <p className="mt-[11px] text-right text-[13px] leading-[1.5] text-[#655e4f] max-[600px]:text-xs">
-        Videography by{' '}
-        <a
-          href="https://www.instagram.com/ryantongmedia?lqvp=MTR5bWcxbGxqaG9tdg=="
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-medium text-ink underline underline-offset-[3px]"
-        >
-          Ryan Tong Media ↗
-        </a>
-      </p>
-      {open ? <FilmDialog titleId={titleId} onClose={closeFilm} /> : null}
-    </Reveal>
+          <span className="pointer-events-none absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 font-display text-xs font-bold text-cream transition-colors group-hover:bg-brown sm:bottom-6 sm:left-6 sm:px-5 sm:py-3 sm:text-sm">
+            <PlayIcon />
+            Watch the film
+          </span>
+        </button>
+        <p className="mt-[11px] text-right text-[13px] leading-[1.5] text-[#655e4f] max-[600px]:text-xs">
+          Videography by{' '}
+          <a
+            href="https://www.instagram.com/ryantongmedia?lqvp=MTR5bWcxbGxqaG9tdg=="
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-ink underline underline-offset-[3px]"
+          >
+            Ryan Tong Media ↗
+          </a>
+        </p>
+        {open ? <FilmDialog titleId={titleId} onClose={closeFilm} /> : null}
+      </Reveal>
+    </div>
   )
 }
