@@ -31,7 +31,19 @@ function scrollToCurrentHash() {
 
 function App() {
   useLayoutEffect(() => {
-    scrollToCurrentHash()
+    const scroll = () => {
+      scrollToCurrentHash()
+    }
+
+    scroll()
+    window.addEventListener('hashchange', scroll)
+    window.addEventListener('load', scroll)
+    void document.fonts?.ready.then(scroll)
+
+    return () => {
+      window.removeEventListener('hashchange', scroll)
+      window.removeEventListener('load', scroll)
+    }
   }, [])
 
   return (

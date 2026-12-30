@@ -21,7 +21,7 @@ const tallyPopupProps = {
 
 export default function Give() {
   return (
-    <section id="give">
+    <section id="getinvolved">
       <div className="mx-auto w-full max-w-[1400px] px-6 md:px-10 lg:px-14 grid gap-16 py-24 lg:grid-cols-12 lg:gap-10 lg:py-36">
         <Reveal className="lg:col-span-7">
           <p className="eyebrow flex items-center gap-4 text-brown">
@@ -90,10 +90,7 @@ export default function Give() {
           className="lg:col-span-5 lg:col-start-8 lg:self-end"
           delay={120}
         >
-          <div
-            id="getinvolved"
-            className="border border-ink/15 bg-warm-white p-8 md:p-12"
-          >
+          <div className="border border-ink/15 bg-warm-white p-8 md:p-12">
             <span aria-hidden="true" className="block h-px w-12 bg-gold" />
             <h3 className="mt-8 font-display text-4xl font-black leading-[1.02] tracking-tight md:text-5xl">
               Be part of what comes next
