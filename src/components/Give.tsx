@@ -16,7 +16,7 @@ const tallyPopupProps = {
   rel: 'noopener noreferrer',
   'data-tally-open': TALLY_GET_INVOLVED_FORM_ID,
   'data-tally-layout': 'modal',
-  'data-tally-overlay': '1',
+  'data-tally-width': '600',
 } as const
 
 export default function Give() {
