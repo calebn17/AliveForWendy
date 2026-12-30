@@ -202,6 +202,17 @@ export default function AliveFilm() {
           Watch the film
         </span>
       </button>
+      <p className="mt-[11px] text-right text-[13px] leading-[1.5] text-[#655e4f] max-[600px]:text-xs">
+        Videography by{' '}
+        <a
+          href="https://www.instagram.com/ryantongmedia?lqvp=MTR5bWcxbGxqaG9tdg=="
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-ink underline underline-offset-[3px]"
+        >
+          Ryan Tong Media ↗
+        </a>
+      </p>
       {open ? <FilmDialog titleId={titleId} onClose={closeFilm} /> : null}
     </Reveal>
   )

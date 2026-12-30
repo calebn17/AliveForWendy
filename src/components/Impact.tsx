@@ -16,8 +16,8 @@ const stats = [
     delay: 120,
   },
   {
-    value: 'One Mission',
-    body: 'Advancing research. Inspiring people to live fully.',
+    value: '255',
+    body: 'Run club participations across three Bay Area runs in 2026.',
     className:
       'flex flex-col-reverse justify-end border-b border-cream/25 py-12 md:border-b-0 md:py-14 md:border-l md:border-cream/25 md:pl-10',
     delay: 240,

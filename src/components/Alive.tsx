@@ -39,7 +39,7 @@ export default function Alive() {
       <div className="bg-sand">
         <div className="mx-auto w-full max-w-[1400px] px-6 md:px-10 lg:px-14 py-20 lg:py-32">
           <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
-            <Reveal className="lg:col-span-5">
+            <Reveal className="flex flex-col lg:col-span-5">
               <p className="eyebrow flex items-center gap-4 text-brown">
                 <span>04</span>
                 <span aria-hidden="true" className="h-px w-10 bg-gold" />
@@ -56,7 +56,7 @@ export default function Alive() {
                   ALIVE is our signature community initiative, a fitness and wellness festival inspired by Wendy’s philosophy of living fully. Through movement, connection and shared experiences, we bring people together to raise awareness and support research for Mucinous ovarian cancer.
                 </p>
               </div>
-              <dl className="mt-10 border-t border-ink/25">
+              <dl className="mt-10 border-t border-ink/25 lg:mb-12">
                 {facts.map((fact) => (
                   <div
                     key={fact.label}
@@ -69,6 +69,25 @@ export default function Alive() {
                   </div>
                 ))}
               </dl>
+              <div
+                id="festival-feedback"
+                className="mt-8 flex items-center gap-[21px] max-[600px]:mt-[26px] max-[600px]:gap-[15px] lg:mt-auto"
+              >
+                <p className="shrink-0 font-display text-[clamp(52px,7vw,84px)] font-black leading-[0.95] tracking-[-0.04em]">
+                  95%
+                </p>
+                <div>
+                  <h3 className="font-display text-[25px] font-black leading-[1.2] max-[600px]:text-[23px]">
+                    would attend again.
+                  </h3>
+                  <p className="mt-[5px] text-sm leading-[21px]">
+                    of respondents to our 2026 festival post-event survey.
+                  </p>
+                  <p className="mt-2 text-[11px] uppercase tracking-[0.08em] text-[#4b4130]">
+                    45 survey responses
+                  </p>
+                </div>
+              </div>
             </Reveal>
             <Reveal
               className="grid grid-cols-12 content-start gap-4 self-start lg:col-span-7 lg:gap-5"
